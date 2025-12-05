@@ -1,5 +1,7 @@
 [Welcome to the visualize-it wiki!](https://github.com/barionleg/visualize-it/wiki/Home)
 
+lokalt:  L:\Clones_github\visualize-it\visualize-it-main\visualize-it-main\waves
+
 barionleg ჩანართები გვიბრუნდება ტროფეებად წაღებული კვადვებბი (КВ cКоДВЕВВ) QuAИтიq
 
 https://barionleg.github.io/visualize-it/nuclear_fusion/simulation.html
