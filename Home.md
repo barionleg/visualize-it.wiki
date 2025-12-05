@@ -1,5 +1,6 @@
-[Welcome to the visualize-it wiki!
-](https://github.com/barionleg/visualize-it/wiki/Home)
+[Welcome to the visualize-it wiki!](https://github.com/barionleg/visualize-it/wiki/Home)
+
+barionleg ჩანართები გვიბრუნდება ტროფეებად წაღებული კვადვებბი QuAИтიq
 
 https://barionleg.github.io/visualize-it/nuclear_fusion/simulation.html
 
