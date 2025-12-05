@@ -113,6 +113,8 @@ This website serves to provide an interactive learning experience for topics in 
 
 https://barionleg.github.io/visualize-it/ant_colony_optimization/simulation.html
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b53f0608-3c71-4768-a972-67ca04c38bb7" />
+
 https://barionleg.github.io/visualize-it/artificial_life/simulation.html
 
 https://barionleg.github.io/visualize-it/assets/simulation.html
@@ -243,9 +245,15 @@ https://barionleg.github.io/visualize-it/toner_tu/simulation.html
 
 https://barionleg.github.io/visualize-it/travelling_salesman/simulation.html
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/4096c5fb-1b9d-47c1-a28c-d954fdc01c70" />
+
 https://barionleg.github.io/visualize-it/trig_functions/simulation.html
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/81b59bc0-f87c-4c82-b6e9-45dea58da7a6" />
+
 https://barionleg.github.io/visualize-it/vicsek_model/simulation.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cd112511-c6f9-42d0-aafc-eaafb4c0c1da" />
 
 https://barionleg.github.io/visualize-it/videos/firefly_sync.mp4
 
