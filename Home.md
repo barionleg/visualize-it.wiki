@@ -121,7 +121,11 @@ https://barionleg.github.io/visualize-it/assets/simulation.html
 
 https://barionleg.github.io/visualize-it/background_patterns/simulation.html
 
+♭Ærnoulli©♬₽€r©ola$ion
+
 https://barionleg.github.io/visualize-it/bernoulli_percolation/simulation.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0eeecc08-e1f2-40b1-9b73-28ddcbc3033d" />
 
 https://barionleg.github.io/visualize-it/bezier_curves/simulation.html
 
