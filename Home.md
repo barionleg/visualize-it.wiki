@@ -303,6 +303,35 @@ so music by Solar light Speed (C) ...
 
 TEmpheratured are probably abreviature and it are: Tid, Energy, mass, pressure, hitze (heat) and many more inclusive dencity of air, გაუხშოება, where Air Nautical Object mooving ... 
 
+even like I remebærung and märk the SAAMI 🚩 FLAggAN are not simple Drapeaux ... It helping me to remembærung h²o genererung by enormt light ...
+
+I know it sounds bit unpossible, but solarvoltaic (solarcell) should be sound also same unreal, when people listening first mechanic musical Gramaphones, but today Solarvoltaic are every willage, there people are in need for autonomic energy resources; and if may family and GrandParan, so well Parants, Uncles, Tantes, Neighbours or even nannis & teachers all worked inutti Music, Architecture, Old scripts recognising and such, it could be in me are those 
+genetic sequency and why not help to society in difficult researches? 
+
+I offently say to my dear classmates, to r)))))))))))))))))))))))))))))=====================================
+
+arrive here to do such things, because we was a monument like 46 chromosomes ... and who could made that associacions for us, then my / our GrandParants: 
+
+I have to go now, nut it be continiued ...
+
+Lee b.
+
+I märk that red part of SAAMI Flaggan are 255 pixel and there I start belive, that LAPPLANd could be a Monument of LARLANd. I grew uPp in Georgia, there are special geotisch or geoboard with unic Winstitute of TAMAdA & SADgegrdzelo, there people under dirigering of Tamada talk about each others suxxess ... and that are a very point for Scientific iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiooooooooooooiiiiiiiiiiiiiiiiiiiiiiiiååååååååååååååååååååååååååååååååååååååååååååioooooooooooooooooooooååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååååiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+
+parallels; I even guess or remembær that 1 Galaxy JAhRE (ÅR, year) are 255 000 000 Earth Years, so I catch parallels to Rgb Color & Network mask parralels ... As we know we moving together with uPp to 400 STARSYSTEMS together and it are our SPACECRAFT. and we moving in Galaxy ARM, in georgian enad dialect: BORJgALi describe that Galactic ARms ...  we moving inside like 🌀 spiralicly ...
+
+All my minds could be in contact with lokal peoples bit changed, or I mean they also could be involved in researches and not only they, but even all people I knew before, and also my genetic Partnerinnas ... 
+
+
+Lee b.
+
+20251208 PARIS  
+
+
+<img width="267" height="618" alt="image" src="https://github.com/user-attachments/assets/cec398cb-6c05-4a78-bec1-c9f8793ef874" />
+
+
+
 https://barionleg.github.io/visualize-it/bezier_curves/index.html
 
 
