@@ -285,5 +285,25 @@ https://barionleg.github.io/visualize-it/xy_model/simulation.html
 
 
 
+___
+___
+
+https://barionleg.github.io/visualize-it/bezier_curves/simulation.html
+
+
+with h.pi  harmoniclick Pi.
+
+OBS! That qpi or h.pi are for more advanced visualisations on quantic stage ... but anyway harmonic fraquency numbers devided on harmoniclick Pi equal integer numbers, without decimals; so, it means that harmonic frequency equal harmonic frequency circles and when we devide it on h.Pi it are a Radii (Radius).
+
+ mocicalusacion = mocika Lus (ljus) Å C ion 
+
+so music by Solar light Speed (C) ...
+
+... where  sPeed = СРЕДА = გარემო ...
+
+TEmpheratured are probably abreviature and it are: Tid, Energy, mass, pressure, hitze (heat) and many more inclusive dencity of air, გაუხშოება, where Air Nautical Object mooving ... 
+
+https://barionleg.github.io/visualize-it/bezier_curves/index.html
+
 
 I.B. or Lee b. (NOTA bENE binärt)
